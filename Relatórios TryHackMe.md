@@ -230,5 +230,5 @@ também podem ser configuradas para escutar em uma determinada porta, e então o
 
 <h1>Minha evolução da semana 😎</h1>
 <p align="center">
-<img width="492" height="230" alt="image" src="https://github.com/user-attachments/assets/ebd33974-1bd6-4fe4-a34b-7306c72eec30" />
+<img width="472" height="217" alt="image" src="https://github.com/user-attachments/assets/9c3cf247-82a2-465d-aac2-5afb9128830a" />
 </p>
