@@ -27,8 +27,9 @@
 <img width="210" height="215" alt="Captura de tela 2026-12-17 132649" src="https://github.com/user-attachments/assets/1499f1b3-f60d-4f11-b689-dbbcd9716d6b" />
 <img width="210" height="215" alt="Captura de tela 2026-12-17 132654" src="https://github.com/user-attachments/assets/f49665a7-0357-4fa3-ac09-b8a1db3fe3ae" />
 <img width="210" height="215" alt="Captura de tela 2026-12-17 132701" src="https://github.com/user-attachments/assets/b9c1047d-d895-4117-b659-a19e922a0017" />
-<img width="210" height="215" alt="Captura de tela 2026-12-17 132706" src="https://github.com/user-attachments/assets/91f924b8-8c0e-4a4d-a86d-bb1af4ab2fd2" />
+<img width="210" height="210" alt="Captura de tela 2026-12-17 132706" src="https://github.com/user-attachments/assets/91f924b8-8c0e-4a4d-a86d-bb1af4ab2fd2" />
 <img width="210" height="210" alt="Captura de tela 2026-12-17 132739" src="https://github.com/user-attachments/assets/a672d185-4b3d-4575-b661-68d60aa534ba" />
 <img width="210" height="215" alt="Captura de tela 2026-12-17 132745" src="https://github.com/user-attachments/assets/767485cd-9da4-4076-93bb-6a0b98fe822b" />
+<img width="210" height="215" alt="image" src="https://github.com/user-attachments/assets/d60d2714-e2c7-45ea-9820-7d37ba658892" />
 
 
