@@ -2,7 +2,7 @@
 
 <h2>Minha evolução da semana 😎</h2>
 <p align="center">
-<img width="730" height="88" alt="image" src="https://github.com/user-attachments/assets/d094bbb0-fc09-4820-a218-2fc4760bd169" />
+<img width="723" height="100" alt="image" src="https://github.com/user-attachments/assets/736ae6a5-a03a-4c73-82fe-47f29577ab11" />
 </p>
 
 # Distintivos🎖️
